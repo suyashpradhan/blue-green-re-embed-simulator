@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"lib/embeddings.ts -> @xenova/transformers\":{\"id\":\"lib/embeddings.ts -> @xenova/transformers\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_xenova_transformers_src_models_js-_app-pages-browser_node_mod-daecac.js\"]}}"
